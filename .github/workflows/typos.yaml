@@ -38,8 +38,8 @@ jobs:
     with:
       name: typos
       # renovate: datasource=github-releases depName=crate-ci/typos
-      version: v1.52.2
-      revision: 276087d9a4f06398b3e04825487805e2d7375888
+      version: v1.53.0
+      revision: 530a344fe896d73d3051f14d9985d10463c95fba
       upstream: crate-ci/typos
       version_var: TYPOS_VERSION
       push: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
