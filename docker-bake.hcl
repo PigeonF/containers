@@ -82,7 +82,7 @@ variable "_bases" {
       # renovate:
       name = "mcr.microsoft.com/windows/nanoserver"
       tag = "ltsc2025"
-      digest = "sha256:5c42e42b31816a3a7619cb71b4f14353793a47293e198dbde8fe4fce2c8935cb"
+      digest = "sha256:4a74d1ce2c95d2236e84c79295fd473e68b5899d8b465d940aa145e7fc63526c"
       suffixes = ["ltsc", "ltsc2025"]
       platforms = ["windows/amd64"]
     }
