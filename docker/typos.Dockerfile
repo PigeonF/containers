@@ -10,13 +10,13 @@ FROM docker.io/library/debian:trixie-slim AS base-linux
 FROM --platform=$BUILDPLATFORM docker.io/library/busybox:latest AS packages
 WORKDIR /packages/
 # renovate: datasource=github-releases packageName=crate-ci/typos
-ARG TYPOS_VERSION=v1.53.0
-# renovate: datasource=github-release-attachments packageName=crate-ci/typos digestVersion=v1.53.0
-ARG TYPOS_CHECKSUM_LINUX_AMD64=e9f7ad767336661a22b4977e929bdb8fef3d3d1ddb630e0cace651058e762681
-# renovate: datasource=github-release-attachments packageName=crate-ci/typos digestVersion=v1.53.0
-ARG TYPOS_CHECKSUM_LINUX_ARM64=836dc050ba38f728ec8ed35ecb6d47d2959a8a6a9f22003c2dac0e08e605f7e6
-# renovate: datasource=github-release-attachments packageName=crate-ci/typos digestVersion=v1.53.0
-ARG TYPOS_CHECKSUM_WINDOWS_AMD64=275d91f4f695cd26a1f296154e4073ff1efbbe7ebbdd6d041ed5cd5dd96ebf1b
+ARG TYPOS_VERSION=v1.54.1
+# renovate: datasource=github-release-attachments packageName=crate-ci/typos digestVersion=v1.54.1
+ARG TYPOS_CHECKSUM_LINUX_AMD64=35f9abe76a0aa880fec9c7a26534382802481387c1e17635b0988eb76690d295
+# renovate: datasource=github-release-attachments packageName=crate-ci/typos digestVersion=v1.54.1
+ARG TYPOS_CHECKSUM_LINUX_ARM64=714fb318cfb536f31919d11b9876207ee2eae12b60f9d1ed6e9ca457e0ee273a
+# renovate: datasource=github-release-attachments packageName=crate-ci/typos digestVersion=v1.54.1
+ARG TYPOS_CHECKSUM_WINDOWS_AMD64=b47b47694578064d30fa1f13b5f05b87edc9dda81ca9fdc05630c1f1cdb47525
 ADD \
   --unpack=true \
   --checksum=sha256:${TYPOS_CHECKSUM_LINUX_AMD64} \
